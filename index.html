@@ -20,13 +20,14 @@ p{font-size:14px;line-height:1.9;color:#e4dddd;margin:7px 0;overflow-wrap:anywhe
 .bullet{font-size:14px;line-height:1.9;color:#e4dddd;padding-left:12px}
 .finding{border-left:2px solid var(--red);padding:10px 14px;background:#5a161d2b;color:#fff;font-weight:700;letter-spacing:.025em}
 .docmeta{border-top:1px solid var(--line);margin-top:24px;padding-top:14px;color:#988b8d;font:10px/1.7 Arial,sans-serif;letter-spacing:.12em}
-.controls{display:flex;justify-content:space-between;align-items:center;min-height:42px}
-button{border:1px solid #6e3038;background:#170e10;color:#f4e9ea;padding:10px 17px;font:11px Arial,sans-serif;letter-spacing:.1em;cursor:pointer}
-button:hover:not(:disabled){background:#76212b;border-color:#b53a46}
-button:disabled{opacity:.28;cursor:default}
+.controls{display:flex;justify-content:space-between;align-items:center;min-height:48px;order:-1;padding:3px 0}
+button{border:1px solid #f0525e;background:#c92332;color:#fff;padding:13px 22px;font:700 12px Arial,sans-serif;letter-spacing:.1em;cursor:pointer;box-shadow:0 4px 16px #b51f2d55}
+button:hover:not(:disabled){background:#ed3544;border-color:#ff7a83;box-shadow:0 5px 20px #d52b3a88}
+button:disabled{opacity:.48;cursor:default;box-shadow:none}
 #counter{font:10px Arial,sans-serif;letter-spacing:.18em;color:#b6a6a8}
 @media(max-width:520px){body{padding:10px}.frame{height:96dvh;gap:9px}.page{padding:25px 20px}.masthead{font-size:9px}p,.bullet{font-size:13px;line-height:1.8}h1{font-size:30px}}
 </style></head><body><main class="frame">
+<nav class="controls" aria-label="Page navigation"><button id="prev" type="button" disabled>← 上一頁</button><span id="counter">PAGE 01 / 02</span><button id="next" type="button">下一頁 →</button></nav>
 <header class="masthead"><strong>Forensic Pathology Department</strong><span id="top-page">PAGE 01 / 02</span></header>
 <section class="book" aria-label="Two-page forensic report">
 <article class="page active" id="page1"><h1>POST-MORTEM EXAMINATION REPORT</h1>
@@ -269,5 +270,5 @@ button:disabled{opacity:.28;cursor:default}
 <div class="eyebrow">報告結束</div>
 <div class="eyebrow">機密文件 — 法醫醫療文件</div>
 <p>文件編號：HFD/PM/2026/1847</p><div class="docmeta">機密文件 — 法醫醫療文件<br>文件編號：HFD/PM/2026/1847</div></article>
-</section><nav class="controls" aria-label="Page navigation"><button id="prev" type="button" disabled>← 上一頁</button><span id="counter">PAGE 01 / 02</span><button id="next" type="button">下一頁 →</button></nav>
+</section>
 </main><script>(()=>{const pages=[document.getElementById('page1'),document.getElementById('page2')],prev=document.getElementById('prev'),next=document.getElementById('next'),counter=document.getElementById('counter'),topPage=document.getElementById('top-page');let current=0;function show(i){current=i;pages.forEach((p,n)=>p.classList.toggle('active',n===i));prev.disabled=i===0;next.disabled=i===1;counter.textContent='PAGE 0'+(i+1)+' / 02';topPage.textContent='PAGE 0'+(i+1)+' / 02';pages[i].scrollTop=0}prev.addEventListener('click',()=>show(0));next.addEventListener('click',()=>show(1))})();</script></body></html>
